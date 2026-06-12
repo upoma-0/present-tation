@@ -1,0 +1,1017 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./src/output.css" rel="stylesheet">
+</head>
+<body class="max-w-full overflow-x-hidden">
+
+  
+  <nav class="relative max-w-full">
+  <img src="./img/Rectangle 9.png" alt="" class="w-full object-cover">
+      <div class="absolute top-0 left-0 px-4 md:px-10 py-5 items-center">
+        <img src="./img/logo_coffe.svg" alt="">
+      </div>
+      <div class=" absolute top-6 left-1/2 -translate-x-1/2 md:left-[30%] md:translate-x-0 cursor-pointer items-center">
+        <ul class="flex gap-4 md:gap-10">
+          <li><a href="index.html" class="navLinkItem  text-orange-500">Home</a></li>
+          <li><a href="about.html" class="navLinkItem  text-orange-500">About us</a></li>
+          <li><a href="Product.html" class="navLinkItem">Our Products</a></li>
+          <li><a href="delivery.html" class="navLinkItem">Delivery</a></li>
+        </ul>
+      </div>
+
+     <div class="absolute top-4 md:top-4 left-2 right-2 md:left-auto md:right-[14%] w-auto md:w-auto flex items-center">
+    <input
+      id="search"
+      placeholder="Search" type="search" placeholder="Search..."
+      class="rounded-2xl px-7 py-2 border border-gray-700 z-40 "/>
+    <img
+    src="./img/akar-icons_search.svg"
+    alt="search"
+    class="absolute left-1 top-2"/>
+  </div>
+<!--add to cart-->
+  <div class=" absolute top-6 right-4 md:right-28 items-center cursor-pointer">
+    <img src="./img/icons_cart.svg" alt="" id="cartIcon" class="cursor-pointer">
+    <span id="cartCount" class="absolute -top-2 -right-2 bg-red-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm">0</span>
+  </div>
+<!--close-->
+     <div class=" absolute font-poppins top-28 md:top-40  hero font-semibold pl-4 md:pl-20 text-2xl md:text-5xl text-orange-950  leading-relaxed w-full md:w-xl h-auto">
+      <p>Enjoy your <span class="text-orange-600">coffee</span> before your activity</p>
+     </div>
+
+     <div class="absolute top-72 md:top-80 font-poppins pl-4 md:pl-20 text-sm md:text-lg text-gray-500 w-full md:w-xl h-auto leading-normal">
+      <p>Boost your productivity and build your mood with a glass of coffee in the morning </p>
+     </div>
+
+     <div class="absolute top-[22rem] md:top-96 pl-4 md:pl-20 flex flex-col md:flex-row gap-4 md:gap-8">
+
+  <button id="orderNowBtn" class="flex items-center gap-5 bg-orange-950 text-white font-semibold rounded-full px-10 py-3 pl-6 cursor-pointer" onclick="showOrderSummary()">
+    <span>Order now</span>
+    <img src="./img/icons_cart.svg" alt="Cart" class="bg-orange-400 rounded-full ml-3 pr-4 pl-4">
+  </button>
+
+  <p id="moreMenuBtn" class=" text-orange-800 text-sm md:text-xl hover:text-orange-950 underline cursor-pointer pt-4">more menu</p>
+</div>
+
+<div class="absolute top-[28rem] md:top-24 right-1/2 md:right-14 translate-x-1/2 md:translate-x-0">
+  
+  <div class="relative w-md h-12">
+    <img
+      src="./img/Ellipse 5.png"
+      alt=""
+      class="absolute top-0 left-0 z-10 w-xs">
+
+    <img
+      src="./img/unsplash_PKXAiiy1O4U.png"
+      alt=""
+      class="absolute top-6 left-10 z-50 w-3xs">
+  </div>
+  <button class="absolute px-8 py-2 z-20 left-0 -translate-x-10 -translate-y-4 shadow-lg bg-white border-4 border-orange-500 rounded-4xl font-bold">Cappuccino</button>
+
+</div>
+
+<section id="menuSection" class="relative md:absolute top-auto md:top-96 py-10 md:py-20 px-4 md:px-20">
+  <!-- Section Title -->
+  <div class="font-poppins font-semibold text-2xl cursor-pointer pt-11 pl-6">
+    Popular <span class="text-orange-500 underline">now</span>
+  </div>
+
+  <!-- Absolute Cards Container -->
+  <div class="relative md:absolute flex flex-col md:flex-row gap-6 md:gap-12">
+    
+    <!-- Card 1 -->
+    <div class="w-full md:w-[355px] h-auto md:h-[385px] flex-none rounded-xl shadow-lg text-center bg-white">
+      <div>
+        <img src="./img/latte.png" alt="espresso" class="w-[307px] h-[226px] object-cover pt-4 mx-auto" data-name="Vanilla Latte" data-price="800">
+        <h3 class="font-poppins text-left font-semibold text-lg pt-2 px-4 flex justify-between items-center">
+          <span>Vanilla Latte</span>
+          <span class="text-sm flex items-center gap-1">
+            <i class="fa-solid fa-bangladeshi-taka-sign"></i> ৳ 800
+          </span>
+        </h3>
+        <div class="flex items-center gap-3 mt-5 px-4">
+          <button class="px-4 py-1 bg-white border-2 border-orange-800 rounded-2xl font-poppins font-semibold">Hot</button>
+          <button class="px-4 py-1 bg-white border-2 border-orange-800 rounded-2xl font-poppins font-semibold">Cold</button>
+          <button class="add-to-cart ml-auto bg-orange-900 text-white px-8 py-2 rounded-lg text-sm cursor-pointer" data-name="Vanilla Latte" data-price="800">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="w-[355px] h-[385px] flex-none rounded-xl shadow-lg text-center bg-white">
+      <div>
+        <img src="./img/espresso.png" alt="latte" class="w-[307px] h-[226px] object-cover pt-4 mx-auto" data-name="Espresso" data-price="900">
+        <h3 class="font-poppins text-left font-semibold text-lg pt-2 px-4 flex justify-between items-center">
+          <span>Espresso</span>
+          <span class="text-sm flex items-center gap-1">
+            <i class="fa-solid fa-bangladeshi-taka-sign"></i>৳ 900
+          </span>
+        </h3>
+        <div class="flex items-center gap-3 mt-5 px-4">
+          <button class="px-4 py-1 bg-white border-2 border-orange-800 rounded-2xl font-poppins font-semibold">Hot</button>
+          <button class="px-4 py-1 bg-white border-2 border-orange-800 rounded-2xl font-poppins font-semibold">Cold</button>
+           <button class="add-to-cart ml-auto bg-orange-900 text-white px-8 py-2 rounded-lg text-sm cursor-pointer" data-name="Espresso" data-price="900">Add to Cart</button>
+          
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="w-[355px] h-[385px] flex-none rounded-xl shadow-lg text-center bg-white">
+      <div>
+        <img src="./img/hazelnut latte.png" alt="cappuccino" class="w-[307px] h-[226px] object-cover pt-4 mx-auto" data-name="Hazelnut Latte" data-price="850">
+        <h3 class="font-poppins text-left font-semibold text-lg pt-2 px-4 flex justify-between items-center">
+          <span>Hazelnut Latte</span>
+          <span class="text-sm flex items-center gap-1">
+            <i class="fa-solid fa-bangladeshi-taka-sign"></i>৳ 850
+          </span>
+        </h3>
+        <div class="flex items-center gap-3 mt-5 px-4">
+          <button class="px-4 py-1 bg-white border-2 border-orange-800 rounded-2xl font-poppins font-semibold">Hot</button>
+          <button class="px-4 py-1 bg-white border-2 border-orange-800 rounded-2xl font-poppins font-semibold">Cold</button>
+           <button class="add-to-cart ml-auto bg-orange-900 text-white px-8 py-2 rounded-lg text-sm cursor-pointer" data-name="Hazelnut Latte" data-price="850">Add to Cart</button>
+          
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="delivery gap-5 pt-20 md:pt-52">
+  <h2 class="font-poppins px-4 md:px-36 text-center md:text-left font-semibold text-3xl w-full leading-2 pb-16">How to use delivery <span class="underline">service</span></h2>
+
+  <div class="flex flex-col md:flex-row gap-10 md:gap-6 justify-evenly pb-20 md:pb-52">
+
+              <div class="w-xs h-64 pl-8 pt-4 ">
+               <img src="./img/image.svg" alt="" class="pl-12">
+              <p class="font-poppins text-lg font-semibold pl-10">choose your coffee</p>
+               <p class="font-poppins font text-sm pl-8">there are 20+ coffees for you</p>
+              </div>
+
+              <div class="w-xs h-64 pl-8 pt-4">
+               <img src="./img/food-truck 1.svg" alt="" class="pl-12">
+               <p class="font-poppins text-lg font-semibold pl-10">we delivery it to you</p>
+               <p class="font-poppins font text-sm pl-12">Choose delivery service</p>
+              </div>
+
+              <div class="w-xs h-64 pl-8 pt-4">
+               <img src="./img/coffee-cup 2.svg" alt="" class="pl-12">
+               <p class="font-poppins text-lg font-semibold pl-12">Enjoy your coffee</p>
+               <p class="font-poppins font text-sm pl-12">Choose delivery service</p>
+              </div>
+
+  </div>
+
+</section>
+  </nav>
+
+<section class="relative flex flex-col md:flex-row gap-5">
+    <img src="./img/Rectangle 10.png" alt="">
+  
+          <img src="./img/Exclude.png" alt="" class=" absolute top-0 left-0  opacity-10">
+
+          <div class="absolute -top-16 left-40 bg-gray-200 p-4 rounded-2xl">
+            <img src="./img/coffee.png" alt="" class="w-3xs rounded-xl">
+          </div>
+
+          <div class="absolute font-poppins left-1/2 -translate-x-1/2 md:translate-x-0 pt-20">
+
+            <h2 class="text-2xl font-bold text-orange-800  pb-4">About us</h2>
+
+            <h3 class="font-semibold text-lg w-3xs h-16">We provide quality coffee, and ready to deliver.</h3>
+
+            <p class="font-poppins text-gray-500 w-md pt-3 h-20">We are a company that makes and distributes delicious drinks. our main product is made with a secret recipe and available in stores worldwide.</p>
+
+            <button class="px-4 py-2.5 rounded-4xl bg-amber-950 text-orange-500 mt-6">Get your coffee</button>
+
+          </div>
+  </section>
+
+         <section class="container mx-auto px-6 font-poppins pt-10 pb-20 justify-items-center">
+                <h2 class="font-semibold text-2xl  pb-16">Special menu for you</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-3 gap-5 max-w-6xl max-auto" id="productGrid">
+
+  <!--dipio-->
+      <div class="product-card group bg-white rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 overflow-hidden" data-category="snacks">
+        <img src="./img/_doppio_1.jpg" alt="Doppio" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="p-6">
+          <div class="flex justify-between items-start mb-4">
+            <h3 class="text-xl font-bold text-gray-900">Doppio</h3>
+            <span class="text-2xl font-bold text-orange-600">৳ 450</span>
+          </div>
+          <p class="text-gray-600 mb-6">Fresh bread with meat & veggies</p>
+          <button class="w-full bg-orange-500 text-white cursor-pointer py-3 rounded-xl font-bold text-lg hover:bg-orange-600 transition-all duration-300 add-to-cart" data-name="Doppio" data-price="450">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+       <!--caramel macchtato-->
+      <div class="product-card group bg-white rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 overflow-hidden" data-category="snacks">
+        <img src="./img/carmel.jpg" alt="Caramel Macchiato" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="p-6">
+          <div class="flex justify-between items-start mb-4">
+            <h3 class="text-xl font-bold text-gray-900">Caramel Macchiato</h3>
+            <span class="text-2xl font-bold text-orange-600">৳ 350</span>
+          </div>
+          <p class="text-gray-600 mb-6">Fresh bread with meat & veggies</p>
+          <button class="w-full bg-orange-500 text-white cursor-pointer py-3 rounded-xl font-bold text-lg hover:bg-orange-600 transition-all duration-300 add-to-cart" data-name="Caramel Macchiato" data-price="350">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+      <!--irish-->
+      <div class="product-card group bg-white rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 overflow-hidden" data-category="snacks">
+        <img src="./img/Irish.webp" alt="Irish" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="p-6">
+          <div class="flex justify-between items-start mb-4">
+            <h3 class="text-xl font-bold text-gray-900">Irish</h3>
+            <span class="text-2xl font-bold text-orange-600">৳ 550</span>
+          </div>
+          <p class="text-gray-600 mb-6">Fresh bread with meat & veggies</p>
+          <button class="w-full bg-orange-500 text-white cursor-pointer py-3 rounded-xl font-bold text-lg hover:bg-orange-600 transition-all duration-300 add-to-cart" data-name="Irish" data-price="550">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+       <!--espresso conpana-->
+      <div class="product-card group bg-white rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 overflow-hidden" data-category="snacks">
+        <img src="./img/espresso-con-panna.jpg" alt="Con Panna" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="p-6">
+          <div class="flex justify-between items-start mb-4">
+            <h3 class="text-xl font-bold text-gray-900">Con Panna</h3>
+            <span class="text-2xl font-bold text-orange-600">৳ 650</span>
+          </div>
+          <p class="text-gray-600 mb-6">Fresh bread with meat & veggies</p>
+          <button class="w-full bg-orange-500 text-white  cursor-pointer py-3 rounded-xl font-bold text-lg hover:bg-orange-600 transition-all duration-300 add-to-cart" data-name="Con Panna" data-price="650">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+       <!--espresso macchiato-->
+      <div class="product-card group bg-white rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 overflow-hidden" data-category="snacks">
+        <img src="./img/espresso-macciato.webp" alt="Macchiato" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="p-6">
+          <div class="flex justify-between items-start mb-4">
+            <h3 class="text-xl font-bold text-gray-900">Macchiato</h3>
+            <span class="text-2xl font-bold text-orange-600">৳ 470</span>
+          </div>
+          <p class="text-gray-600 mb-6">Fresh bread with meat & veggies</p>
+          <button class="w-full bg-orange-500 text-white cursor-pointer py-3 rounded-xl font-bold text-lg hover:bg-orange-600 transition-all duration-300 add-to-cart" data-name="Macchiato" data-price="470">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+
+       <!-- Sandwich -->
+      <div class="product-card group bg-white rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 overflow-hidden" data-category="snacks">
+        <img src="./img/sandwitch.png" alt="Sandwich" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="p-6">
+          <div class="flex justify-between items-start mb-4">
+            <h3 class="text-xl font-bold text-gray-900">Sandwich</h3>
+            <span class="text-2xl font-bold text-orange-600">৳ 350</span>
+          </div>
+          <p class="text-gray-600 mb-6">Fresh bread with meat & veggies</p>
+          <button class="w-full bg-orange-500 text-white cursor-pointer py-3 rounded-xl font-bold text-lg hover:bg-orange-600 transition-all duration-300 add-to-cart" data-name="Sandwich" data-price="350">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+      <!-- Cappuccino -->
+      <div class="product-card group bg-white rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 overflow-hidden" data-category="hot">
+        <img src="./img/cappucino.png" alt="Cappuccino" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="p-6">
+          <div class="flex justify-between items-start mb-4">
+            <h3 class="text-xl font-bold text-gray-900">Cappuccino</h3>
+            <span class="text-2xl font-bold text-orange-600">৳ 870</span>
+          </div>
+          <p class="text-gray-600 mb-6">Classic frothy cappuccino</p>
+          <button class="w-full bg-orange-500 text-white cursor-pointer py-3 rounded-xl font-bold text-lg hover:bg-orange-600 transition-all duration-300 add-to-cart" data-name="Cappuccino" data-price="870">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+       <!--Bruschetta-->
+      <div class="product-card group bg-white rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 overflow-hidden" data-category="snacks">
+        <img src="./img/tomate.webp" alt="Bruschetta" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="p-6">
+          <div class="flex justify-between items-start mb-4">
+            <h3 class="text-xl font-bold text-gray-900">Bruschetta</h3>
+            <span class="text-2xl font-bold text-orange-600">৳ 350</span>
+          </div>
+          <p class="text-gray-600 mb-6">Fresh bread with meat & veggies</p>
+          <button class="w-full bg-orange-500 text-white cursor-pointer py-3 rounded-xl font-bold text-lg hover:bg-orange-600 transition-all duration-300 add-to-cart" data-name="Bruschetta" data-price="350">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+       <!--wings-->
+      <div class="product-card group bg-white rounded-2xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 overflow-hidden" data-category="snacks">
+        <img src="./img/chicken-wings.jpg" alt="Chicken Wings" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="p-6">
+          <div class="flex justify-between items-start mb-4">
+            <h3 class="text-xl font-bold text-gray-900">Buffalo Chicken Wings</h3>
+            <span class="text-2xl font-bold text-orange-600">৳ 350</span>
+          </div>
+          <p class="text-gray-600 mb-6">Fresh bread with meat & veggies</p>
+          <button class="w-full bg-orange-500 text-white cursor-pointer py-3 rounded-xl font-bold text-lg hover:bg-orange-600 transition-all duration-300 add-to-cart" data-name="Buffalo Chicken Wings" data-price="350">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+      </div>
+     </div>
+</section>
+
+
+<section class="relative w-full md:w-4xl overflow-visible pb-20">
+
+  <!-- Background image -->
+  <img src="./img/Rectangle 10.png" alt="" class=" h-20 md:h-96 rounded-r-4xl">
+
+  <!-- Overlay image -->
+  <img src="./img/Exclude.png" alt="" 
+       class="absolute h-20 md:h-96 top-0 left-0  opacity-10 rounded-r-4xl">
+
+  <!-- Heading -->
+  <h2 class="absolute top-32 left-10 font-poppins text-3xl font-bold">
+    What they say about us
+  </h2>
+
+  <!-- Paragraph -->
+  <p class="absolute top-44 left-10 text-gray-500 text-lg font-poppins w-2xs h-20 ">
+    We always provide the best service and always maintain the quality of coffee
+  </p>
+
+  <!-- Card 1 -->
+  <div class="absolute top-16 left-80">
+    <div class="relative left-28">
+      <img src="./img/leady.png" alt="" class="w-44">
+      <div class="absolute left-10 top-48 bottom-32 w-52 h-20 border-4 border-orange-200 bg-orange-300 rounded-lg pl-4">
+        <p class="font-poppins text-lg font-bold">Naura</p>
+        <p class="text-sm leading-tight">
+          The coffee menu here is very much
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card 2 (center) -->
+  <div class="absolute top-16 left-96 ">
+    <div class="relative left-80">
+      <img src="./img/oldman.png" alt="" class="w-44">
+      <div class="absolute left-10 top-48 bottom-32 w-52 h-20 border-4 border-orange-200 bg-orange-300 rounded-lg pl-4">
+        <p class="font-poppins text-lg font-bold">John</p>
+        <p class="text-sm leading-tight">
+          The coffee shop is very convenient
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card 3 (right, outside bg image) -->
+  <div class="absolute top-16 pl-10 right-7 ">
+    <div class="relative left-72">
+      <img src="./img/hotman.png" alt="" class="w-44">
+      <div class="absolute left-10 top-48 bottom-32 w-52 h-20 border-4 border-orange-200 bg-orange-300 rounded-lg pl-4">
+        <p class="font-poppins text-lg font-bold">Azura</p>
+        <p class="text-sm leading-tight">
+          The coffee menu here is very much
+        </p>
+      </div>
+    </div>
+  </div>
+
+</section> 
+
+
+<!-- Footer Section -->
+<!-- Footer Section -->
+<section class="relative w-full h-[28rem] md:h-96 flex items-center justify-center">
+  <!-- Background Image -->
+  <img src="./img/footerimg.png" alt="Coffee Footer" class="w-full h-full object-cover absolute top-0 left-0 z-0">
+
+  <!-- Overlay Content -->
+  <div class="relative z-10 text-center px-4 md:px-0">
+    <!-- Heading -->
+    <h2 class="text-white font-poppins font-semibold text-2xl md:text-3xl mb-2">
+      Subscribe to get 10% discount
+    </h2>
+
+    <!-- Small Description -->
+    <p class="text-white text-sm md:text-base mb-5">
+      Limited time offer for our coffee lovers!
+    </p>
+
+    <!-- Email Form -->
+    <form id="subscribeForm" class="flex flex-col sm:flex-row items-center justify-center bg-white rounded-full overflow-hidden shadow-lg mx-auto">
+      <input
+        type="email"
+        placeholder="Enter your email"
+        class="px-5 py-3 w-64 sm:w-80 outline-none text-gray-600 mb-3 sm:mb-0"
+        required
+      >
+      <button
+        type="submit"
+        class="px-6 py-3 bg-orange-900 text-white font-semibold whitespace-nowrap cursor-pointer hover:bg-orange-700 transition-colors"
+      >
+        Subscribe Now
+      </button>
+    </form>
+
+    <!-- Success Message (hidden initially) -->
+    <p id="successMsg" class="text-green-500 mt-3 hidden font-medium">
+      Thank you for subscribing! 
+    </p>
+
+    <!-- Optional Social Icons -->
+    
+  </div>
+</section>
+
+<!-- JS for showing message below button -->
+<script>
+  const form = document.getElementById('subscribeForm');
+  const successMsg = document.getElementById('successMsg');
+
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    const email = form.querySelector('input[type="email"]').value;
+
+    if(email) {
+      // Show success message
+      successMsg.classList.remove('hidden');
+
+      // Optional: Hide after 5 seconds
+      setTimeout(() => {
+        successMsg.classList.add('hidden');
+      }, 5000);
+
+      // Reset form
+      form.reset();
+    }
+  });
+</script>
+
+
+
+
+<!-- Cart Modal -->
+<div id="cartModal" class="fixed hidden inset-0 bg-black bg-opacity-50 flex justify-center items-center z-50">
+  <div class="bg-white w-11/12 md:w-1/2 rounded-2xl p-6 relative">
+    <button id="closeCart" class="absolute top-4 right-4 text-red-500 font-bold text-xl">✕</button>
+    <h2 class="text-2xl font-bold mb-4">Your Cart</h2>
+    <div id="cartItems" class="max-h-80 overflow-y-auto mb-4">
+      <!-- Cart items will be injected here by JS -->
+    </div>
+    <div class="flex justify-between items-center font-bold text-lg border-t pt-4">
+      <span>Total:</span>
+      <span id="cartTotal">৳0</span>
+    </div>
+    <button id="confirmOrderBtn" class="mt-4 w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600">
+      Confirm Order
+    </button>
+  </div>
+</div>
+
+
+<!-- Order Confirmation Modal -->
+
+
+
+
+
+<!-- More Menu Modal -->
+<div id="moreMenuModal" class="fixed inset-0 bg-black bg-opacity-50 flex justify-center items-center z-50 hidden">
+  <div class="bg-white w-11/12 md:w-4/5 max-h-[90vh] rounded-2xl p-8 relative overflow-y-auto">
+    <button id="closeMoreMenu" class="absolute top-4 right-4 text-red-500 font-bold text-2xl hover:text-red-700">✕</button>
+    <h2 class="text-4xl font-bold mb-8 text-center text-gray-800">Menu</h2>
+    
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 mb-8" id="moreMenuProducts">
+      
+      <div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+        <img src="./img/americano.jpg" alt="Americano" class="w-full h-48 object-cover rounded-xl mb-4">
+        <h3 class="text-xl font-bold mb-2">Americano</h3>
+        <div class="text-2xl font-bold text-orange-600 mb-4">৳450</div>
+        <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" 
+                data-name="Americano" data-price="450">Add to Cart</button>
+      </div>
+
+      <div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+        <img src="./img/ferdo.jpg" alt="Freddo" class="w-full h-48 object-cover rounded-xl mb-4">
+        <h3 class="text-xl font-bold mb-2">Freddo</h3>
+        <div class="text-2xl font-bold text-orange-600 mb-4">৳300</div>
+        <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" 
+                data-name="Freddo" data-price="300">Add to Cart</button>
+      </div>
+
+
+      <div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+        <img src="./img/beefburger.jpg" alt="Beff Burger" class="w-full h-48 object-cover rounded-xl mb-4">
+        <h3 class="text-xl font-bold mb-2">Beef Burger</h3>
+        <div class="text-2xl font-bold text-orange-600 mb-4">৳ 220</div>
+        <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" 
+                data-name="Beef Burger" data-price="220">Add to Cart</button>
+      </div>
+
+       <div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+        <img src="./img/chicken-wings.jpg" alt="chicken wings" class="w-full h-48 object-cover rounded-xl mb-4">
+        <h3 class="text-xl font-bold mb-2">Chicken Wings</h3>
+        <div class="text-2xl font-bold text-orange-600 mb-4">৳ 250</div>
+        <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" 
+                data-name="Chicken Wings" data-price="250">Add to Cart</button>
+      </div>
+
+       <div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+        <img src="./img/Meat Masala Pizza.jpg" alt="meat masala Pizzalass="w-full h-48 object-cover rounded-xl mb-4">
+        <h3 class="text-xl font-bold mb-2">3 Sesion</h3>
+        <div class="text-2xl font-bold text-orange-600 mb-4">৳ 550</div>
+        <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" 
+                data-name="Meat Masala Pizza data-price="550">Add to Cart</button>
+      </div>
+
+      <!-- 1 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/latte.png" alt="Vanilla Latte" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Vanilla Latte</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 350</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Vanilla Latte" data-price="350">Add to Cart</button>
+</div>
+
+<!-- 2 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/espresso.png" alt="Espresso" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Espresso</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 250</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Espresso" data-price="250">Add to Cart</button>
+</div>
+
+<!-- 3 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/hazelnut latte.png" alt="Hazelnut Latte" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Hazelnut Latte</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 380</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Hazelnut Latte" data-price="380">Add to Cart</button>
+</div>
+
+<!-- 4 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/carmel.jpg" alt="Caramel Macchiato" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Caramel Macchiato</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 400</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Caramel Macchiato" data-price="400">Add to Cart</button>
+</div>
+
+<!-- 5 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/americano.jpg" alt="Americano" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Americano</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 300</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Americano" data-price="300">Add to Cart</button>
+</div>
+
+<!-- 6 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/Irish.webp" alt="Irish Coffee" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Irish Coffee</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 450</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Irish Coffee" data-price="450">Add to Cart</button>
+</div>
+
+<!-- 7 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/ferdo.jpg" alt="Freddo" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Freddo</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 320</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Freddo" data-price="320">Add to Cart</button>
+</div>
+
+<!-- 8 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/_doppio_1.jpg" alt="Doppio" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Doppio</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 280</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Doppio" data-price="280">Add to Cart</button>
+</div>
+
+<!-- 9 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/moccacinno.png" alt="Macchiato" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Macchiato</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 330</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Macchiato" data-price="330">Add to Cart</button>
+</div>
+
+<!-- 10 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/espresso-con-panna.jpg" alt="Con Panna" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Con Panna</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 370</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Con Panna" data-price="370">Add to Cart</button>
+</div>
+
+<!-- 11 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/mozzarella chess.avif" alt="Butter Masala Corn" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Butter Masala Corn</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 220</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Butter Masala Corn" data-price="220">Add to Cart</button>
+</div>
+
+<!-- 12 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/French-Fries_8.jpg" alt="French Fries" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">French Fries</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 200</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="French Fries" data-price="200">Add to Cart</button>
+</div>
+
+<!-- 13 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/Cheese Nachos.jpg" alt="Cheese Nachos" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Cheese Nachos</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 300</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Cheese Nachos" data-price="300">Add to Cart</button>
+</div>
+
+<!-- 14 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/mozzarella chess.avif" alt="Mozzarella Sticks" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Mozzarella Sticks</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 350</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Mozzarella Sticks" data-price="350">Add to Cart</button>
+</div>
+
+<!-- 15 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/soft-pretzel-bites.jpg" alt="Pretzel Bites" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Pretzel Bites</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 250</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Pretzel Bites" data-price="250">Add to Cart</button>
+</div>
+
+<!-- 16 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/chicken-wings.jpg" alt="Buffalo Chicken Wings" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Buffalo Chicken Wings</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 450</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Buffalo Chicken Wings" data-price="450">Add to Cart</button>
+</div>
+
+<!-- 17 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/tomate.webp" alt="Bruschetta" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Bruschetta</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 300</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Bruschetta" data-price="300">Add to Cart</button>
+</div>
+
+<!-- 18 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/vesi rollr.avif" alt="Vegetable Roll" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Vegetable Roll</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 250</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Vegetable Roll" data-price="250">Add to Cart</button>
+</div>
+
+<!-- 19 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/margherita-pizza.jpg" alt="Margherita Pizza" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Margherita Pizza</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 550</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Margherita Pizza" data-price="550">Add to Cart</button>
+</div>
+
+<!-- 20 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/pepperoni-pizza.jpg" alt="Pepperoni Pizza" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Pepperoni Pizza</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 650</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Pepperoni Pizza" data-price="650">Add to Cart</button>
+</div>
+
+<!-- 20 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/iced-coffee.jpg" alt="Iced Coffee" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Iced Coffee</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 300</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Iced Coffee" data-price="300">Add to Cart</button>
+</div>
+
+<!-- 21 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/cappucino.png" alt="Cappuccino" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Cappuccino</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 350</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Cappuccino" data-price="350">Add to Cart</button>
+</div>
+
+<!-- 22 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/mocha.webp" alt="Mocha" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Mocha</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 380</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Mocha" data-price="380">Add to Cart</button>
+</div>
+
+<!-- 23 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/Flat-white.png" alt="Flat White" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Flat White</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 330</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Flat White" data-price="330">Add to Cart</button>
+</div>
+
+<!-- 24 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/affogato.jpg" alt="Affogato" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Affogato</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 400</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Affogato" data-price="400">Add to Cart</button>
+</div>
+
+<!-- 25 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/Irish_Cream_Coffee-1.webp" alt="Irish Cream Coffee" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Irish Cream Coffee</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 450</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Irish Cream Coffee" data-price="450">Add to Cart</button>
+</div>
+
+<!-- 26 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/caramel-latte-4.jpg" alt="Caramel Latte" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Caramel Latte</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 380</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Caramel Latte" data-price="380">Add to Cart</button>
+</div>
+
+<!-- 27 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/Iced_Americano.jpg" alt="Iced Americano" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Iced Americano</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 300</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Iced Americano" data-price="300">Add to Cart</button>
+</div>
+
+<!-- 28 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/french-toast-recipe.jpg" alt="French Toast" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">French Toast</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 280</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="French Toast" data-price="280">Add to Cart</button>
+</div>
+
+<!-- 29 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/pancakes.jpg" alt="Pancakes" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Pancakes</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 320</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Pancakes" data-price="320">Add to Cart</button>
+</div>
+
+<!-- 30 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/chocolate-muffins.jpg" alt="Chocolate Muffin" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Chocolate Muffin</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 180</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Chocolate Muffin" data-price="180">Add to Cart</button>
+</div>
+
+<!-- 31 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/blueberrymuffins.webp" alt="Blueberry Muffin" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Blueberry Muffin</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 190</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Blueberry Muffin" data-price="190">Add to Cart</button>
+</div>
+
+<!-- 32 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/Chocolate-croissant.jpg" alt="Chocolate Croissant" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Chocolate Croissant</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 200</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Chocolate Croissant" data-price="200">Add to Cart</button>
+</div>
+
+<!-- 33 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/Cinnamon-Rolls.jpg" alt="Cinnamon Roll" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Cinnamon Roll</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 220</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Cinnamon Roll" data-price="220">Add to Cart</button>
+</div>
+
+<!-- 34 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/vanilla-cupcakes-.jpg" alt="Vanilla Cupcake" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Vanilla Cupcake</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 180</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Vanilla Cupcake" data-price="180">Add to Cart</button>
+</div>
+
+<!-- 35 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/Chocolate-Cupcake-.jpg" alt="Chocolate Cupcake" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Chocolate Cupcake</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 200</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Chocolate Cupcake" data-price="200">Add to Cart</button>
+</div>
+
+<!-- 36 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/banana-smoothi.webp" alt="Banana Smoothie" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Banana Smoothie</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 250</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Banana Smoothie" data-price="250">Add to Cart</button>
+</div>
+
+<!-- 37 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/Strawberry.webp" alt="Strawberry Smoothie" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Strawberry Smoothie</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 260</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Strawberry Smoothie" data-price="260">Add to Cart</button>
+</div>
+
+<!-- 38 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/mango.webp" alt="Mango Smoothie" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Mango Smoothie</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 270</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Mango Smoothie" data-price="270">Add to Cart</button>
+</div>
+
+<!-- 39 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/Oreo-milkshake-1.jpg" alt="Oreo Milkshake" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Oreo Milkshake</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 300</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Oreo Milkshake" data-price="300">Add to Cart</button>
+</div>
+
+<!-- 40 -->
+<div class="product-card bg-gray-300 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all">
+    <img src="./img/milk-shake-.webp" alt="Chocolate Milkshake" class="w-full h-48 object-cover rounded-xl mb-4">
+    <h3 class="text-xl font-bold mb-2">Chocolate Milkshake</h3>
+    <div class="text-2xl font-bold text-orange-600 mb-4">৳ 320</div>
+    <button class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold hover:bg-orange-600 add-to-cart" data-name="Chocolate Milkshake" data-price="320">Add to Cart</button>
+</div>
+
+      
+    </div>
+  </div>
+</div>
+
+<script>
+
+  document.addEventListener('DOMContentLoaded', function() {
+  let cart = JSON.parse(localStorage.getItem('cart')) || [];
+
+  function updateCart() {
+    const cartCount = document.getElementById('cartCount');
+    if (cartCount) {
+      cartCount.textContent = cart.length;
+    }
+    localStorage.setItem('cart', JSON.stringify(cart));
+  }
+
+  document.querySelectorAll('.add-to-cart').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const name = btn.dataset.name;
+      const price = parseInt(btn.dataset.price);
+      cart.push({name, price});
+      updateCart();
+      const originalText = btn.textContent;
+      btn.textContent = 'Added!';
+      btn.style.background = '#10b981';
+      setTimeout(() => {
+        btn.textContent = originalText;
+        btn.style.background = '';
+      }, 1500);
+    });
+  });
+
+  const cartIcon = document.getElementById('cartIcon');
+  const closeCart = document.getElementById('closeCart');
+  const cartModal = document.getElementById('cartModal');
+  
+  if (cartIcon && cartModal) {
+    cartIcon.addEventListener('click', () => {
+      cartModal.classList.remove('hidden');
+      updateCartDisplay();
+    });
+  }
+  
+  if (closeCart && cartModal) {
+    closeCart.addEventListener('click', () => {
+      cartModal.classList.add('hidden');
+    });
+  }
+
+  window.removeFromCart = function(index) {
+    cart.splice(index, 1);
+    updateCart();
+    updateCartDisplay();
+  };
+
+  function updateCartDisplay() {
+    const cartItems = document.getElementById('cartItems');
+    const cartTotal = document.getElementById('cartTotal');
+    if (!cartItems) return;
+    
+    const total = cart.reduce((sum, item) => sum + item.price, 0);
+    
+    if (cart.length === 0) {
+      cartItems.innerHTML = '<p class="text-gray-500 text-center py-8">Cart is empty</p>';
+    } else {
+      cartItems.innerHTML = cart.map((item, index) => `
+        <div class="flex justify-between items-center p-4 border-b">
+          <span>${item.name}</span>
+          <div class="text-right">
+            <span class="font-bold">৳${item.price}</span>
+            <button onclick="removeFromCart(${index})" class="ml-4 text-red-500 hover:text-red-700">Remove</button>
+          </div>
+        </div>
+      `).join('');
+    }
+    
+    if (cartTotal) {
+      cartTotal.textContent = `৳${total}`;
+    }
+  }
+
+  
+  // Search functionality
+  const searchInput = document.getElementById('search');
+  if (searchInput) {
+    searchInput.addEventListener('input', (e) => {
+      const query = e.target.value.toLowerCase();
+      document.querySelectorAll('.product-card').forEach(card => {
+        const name = card.querySelector('h3')?.textContent.toLowerCase() || '';
+        card.style.display = name.includes(query) ? 'block' : 'none';
+      });
+    });
+  }
+
+  // More menu functionality
+  const moreMenuBtn = document.getElementById('moreMenuBtn');
+  const moreMenuModal = document.getElementById('moreMenuModal');
+  const closeMoreMenu = document.getElementById('closeMoreMenu');
+
+  if (moreMenuBtn) {
+    moreMenuBtn.addEventListener('click', () => {
+      moreMenuModal.classList.remove('hidden');
+    });
+  }
+
+  if (closeMoreMenu) {
+    closeMoreMenu.addEventListener('click', () => {
+      moreMenuModal.classList.add('hidden');
+    });
+  }
+
+  if (moreMenuModal) {
+    moreMenuModal.addEventListener('click', (e) => {
+      if (e.target === moreMenuModal) {
+        moreMenuModal.classList.add('hidden');
+      }
+    });
+  }
+
+document.getElementById('confirmOrderBtn')?.addEventListener('click', () => {
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+  if(cart.length === 0){
+    alert("কার্ট খালি! প্রথমে product add করুন।");
+    return;
+  }
+  window.location.href = 'delivery.html';
+});
+
+
+
+  updateCart();
+});
+
+
+
+
+
+</script>
+
+
+
+
+</body>
+</html>

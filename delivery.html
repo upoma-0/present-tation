@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Tailwind build -->
+  <link href="./src/output.css" rel="stylesheet" />
+  <title>Delivery | Saba Coffee</title>
+</head>
+<body class="bg-gray-50 text-gray-900 overflow-x-hidden">
+
+  <!-- Navbar (same style as others) -->
+  <nav class="container relative mx-auto">
+    <img src="./img/Rectangle 9.png" alt="" class="h-20 w-full object-cover rounded-b-xl" />
+
+    <div class="absolute top-0 left-0 px-10 py-5 items-center">
+      <img src="./img/logo_coffe.svg" alt="" />
+    </div>
+
+    <div class="absolute top-6 left-[30%] cursor-pointer items-center">
+      <ul class="flex gap-10">
+        <li><a href="index.html" class="navLinkItem text-orange-500">Home</a></li>
+        <li><a href="about.html" class="navLinkItem text-orange-500">About us</a></li>
+        <li><a href="Product.html" class="navLinkItem text-orange-500">Our Products</a></li>
+        <li><a href="delivery.html" class="navLinkItem font-semibold text-orange-500">Delivery</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Main content -->
+  <main class="container mx-auto px-6 py-16">
+    <!-- Page title -->
+    <div class="mb-10 text-center">
+      <h1 class="text-4xl font-bold mb-2">Delivery Details</h1>
+      <p class="text-gray-600">Complete your delivery information to place the order.</p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-10 max-w-6xl mx-auto">
+      <!-- Left: Delivery form -->
+      <section class="lg:col-span-2 bg-white rounded-2xl shadow-sm p-8">
+  <h2 class="text-2xl font-semibold mb-6">Delivery Information</h2>
+
+  <form id="deliveryForm" class="space-y-6">
+    <!-- Contact Info -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+      <div>
+        <label class="block text-sm font-medium mb-1 flex items-center gap-1">
+          Full Name <span class="text-red-500">*</span>
+          <span class="text-xs text-gray-400">(আবশ্যক)</span>
+        </label>
+        <input type="text" id="fullName" 
+               class="w-full rounded-xl border border-gray-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-orange-500" 
+               placeholder="আপনার নাম"/>
+        <p class="text-red-500 text-sm mt-1 hidden" id="fullNameError">This field is required.</p>
+      </div>
+
+      <div>
+        <label class="block text-sm font-medium mb-1 flex items-center gap-1">
+          Phone Number <span class="text-red-500">*</span>
+          <span class="text-xs text-gray-400">(আবশ্যক)</span>
+        </label>
+        <input type="tel" id="phone" 
+               class="w-full rounded-xl border border-gray-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-orange-500" 
+               placeholder="+8801XXXXXXXXX"/>
+        <p class="text-red-500 text-sm mt-1 hidden" id="phoneError">This field is required.</p>
+      </div>
+    </div>
+
+    <!-- Address -->
+    <div class="mb-6">
+      <label class="block text-sm font-medium mb-1 flex items-center gap-1">
+        Street Address <span class="text-red-500">*</span>
+        <span class="text-xs text-gray-400">(আবশ্যক)</span>
+      </label>
+      <input type="text" id="address" 
+             class="w-full rounded-xl border border-gray-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-orange-500" 
+             placeholder="হাউস, রোড, এরিয়া"/>
+      <p class="text-red-500 text-sm mt-1 hidden" id="addressError">This field is required.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
+      <div>
+        <label class="block text-sm font-medium mb-1 flex items-center gap-1">
+          City <span class="text-red-500">*</span>
+          <span class="text-xs text-gray-400">(আবশ্যক)</span>
+        </label>
+        <input type="text" id="city" 
+               class="w-full rounded-xl border border-gray-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-orange-500" 
+               placeholder="ঢাকা"/>
+        <p class="text-red-500 text-sm mt-1 hidden" id="cityError">This field is required.</p>
+      </div>
+
+      <div>
+        <label class="block text-sm font-medium mb-1 flex items-center gap-1">
+          Area <span class="text-red-500">*</span>
+          <span class="text-xs text-gray-400">(আবশ্যক)</span>
+        </label>
+        <input type="text" id="area" 
+               class="w-full rounded-xl border border-gray-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-orange-500" 
+               placeholder="ধানমন্ডি, উত্তরা"/>
+        <p class="text-red-500 text-sm mt-1 hidden" id="areaError">This field is required.</p>
+      </div>
+
+      <div>
+        <label class="block text-sm font-medium mb-1 flex items-center gap-1">
+          Postal Code <span class="text-red-500">*</span>
+          <span class="text-xs text-gray-400">(আবশ্যক)</span>
+        </label>
+        <input type="text" id="postalCode" 
+               class="w-full rounded-xl border border-gray-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-orange-500" 
+               placeholder="1205"/>
+        <p class="text-red-500 text-sm mt-1 hidden" id="postalCodeError">This field is required.</p>
+      </div>
+    </div>
+
+    <!-- Delivery Options -->
+    <div class="mb-6">
+      <h3 class="text-lg font-semibold mb-3 flex items-center gap-2">
+        Delivery Option <span class="text-red-500 text-sm">*</span>
+        <span class="text-xs text-gray-400">(আবশ্যক নির্বাচন করুন)</span>
+      </h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <label class="flex items-center gap-3 border rounded-xl px-4 py-3 cursor-pointer hover:bg-gray-50">
+          <input type="radio" name="deliveryType" value="standard" class="h-4 w-4" checked/>
+          <div>
+            <p class="font-medium">Standard Delivery</p>
+            <p class="text-sm text-gray-500">৬০-৯০ মিনিটের মধ্যে</p>
+          </div>
+        </label>
+        <label class="flex items-center gap-3 border rounded-xl px-4 py-3 cursor-pointer hover:bg-gray-50">
+          <input type="radio" name="deliveryType" value="express" class="h-4 w-4"/>
+          <div>
+            <p class="font-medium">Express Delivery</p>
+            <p class="text-sm text-gray-500">৩০-৪৫ মিনিট (অতিরিক্ত চার্জ)</p>
+          </div>
+        </label>
+        <p class="text-red-500 text-sm mt-1 hidden" id="deliveryError">Please select a delivery option.</p>
+      </div>
+    </div>
+
+    <!-- Payment Method -->
+    <div class="mb-6">
+      <h3 class="text-lg font-semibold mb-3 flex items-center gap-2">
+        Payment Method <span class="text-red-500 text-sm">*</span>
+        <span class="text-xs text-gray-400">(আবশ্যক নির্বাচন করুন)</span>
+      </h3>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <label class="flex items-center gap-3 border rounded-xl px-4 py-3 cursor-pointer hover:bg-gray-50">
+          <input type="radio" name="paymentMethod" value="cod" class="h-4 w-4" checked/>
+          <span>Cash on Delivery</span>
+        </label>
+        <label class="flex items-center gap-3 border rounded-xl px-4 py-3 cursor-pointer hover:bg-gray-50">
+          <input type="radio" name="paymentMethod" value="card" class="h-4 w-4"/>
+          <span>Card</span>
+        </label>
+        <label class="flex items-center gap-3 border rounded-xl px-4 py-3 cursor-pointer hover:bg-gray-50">
+          <input type="radio" name="paymentMethod" value="bkash" class="h-4 w-4"/>
+          <span>bKash/Nagad</span>
+        </label>
+        <p class="text-red-500 text-sm mt-1 hidden" id="paymentError">Please select a payment method.</p>
+      </div>
+    </div>
+
+    <!-- Notes -->
+    <div class="mb-6">
+      <label class="block text-sm font-medium mb-1">Order Note <span class="text-xs text-gray-400">(ঐচ্ছিক)</span></label>
+      <textarea id="notes" rows="3" 
+                class="w-full rounded-xl border border-gray-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-orange-500" 
+                placeholder="রাইডারের জন্য বিশেষ নির্দেশনা..."></textarea>
+    </div>
+
+    <!-- Confirm -->
+    <button id="placeOrderBtn" type="submit" 
+            class="w-full bg-orange-500 text-white py-3 rounded-xl font-bold text-lg hover:bg-orange-600 transition cursor-pointer">
+      Place Order
+    </button>
+    <p id="orderMessage" class="mt-3 text-sm text-green-600 hidden">Order placed successfully! We will contact you soon.</p>
+  </form>
+</section>
+
+      <!-- Right: Order summary -->
+      <aside class="bg-white rounded-2xl shadow-sm p-8 h-fit">
+        <h2 class="text-2xl font-semibold mb-6">Order Summary</h2>
+
+        <div id="orderItems" class="space-y-3 max-h-64 overflow-y-auto border-b pb-4 mb-4">
+          <!-- JS diye cart theke items ashbe -->
+          <p class="text-gray-500 text-sm">Loading your cart...</p>
+        </div>
+
+        <div class="space-y-2 text-sm mb-4">
+          <div class="flex justify-between">
+            <span>Subtotal</span>
+            <span id="subtotalAmount">৳0</span>
+          </div>
+          <div class="flex justify-between">
+            <span>Delivery Fee</span>
+            <span id="deliveryFee">৳60</span>
+          </div>
+        </div>
+
+        <div class="flex justify-between items-center border-t pt-4">
+          <span class="text-lg font-bold">Total</span>
+          <span id="totalAmount" class="text-2xl font-bold text-orange-600">৳0</span>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-8 mt-16">
+    <div class="container mx-auto px-6 text-center text-sm">
+      <p>&copy; 2025 Saba Coffee. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Simple JS to read cart from localStorage and show summary -->
+  
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+  const orderItemsEl = document.getElementById("orderItems");
+  const subtotalEl = document.getElementById("subtotalAmount");
+  const deliveryFeeEl = document.getElementById("deliveryFee");
+  const totalEl = document.getElementById("totalAmount");
+  const placeOrderBtn = document.getElementById("placeOrderBtn");
+  const orderMsg = document.getElementById("orderMessage");
+
+  const deliveryFee = 60; // flat fee
+
+
+// === এই 2টা function add করো ===
+function showError(fieldId, message) {
+  const errorEl = document.getElementById(fieldId + 'Error');
+  if (errorEl) {
+    errorEl.textContent = message;
+    errorEl.classList.remove('hidden');
+    document.getElementById(fieldId).classList.add('border-red-500', 'ring-2', 'ring-red-200');
+  }
+}
+
+function clearErrors() {
+  document.querySelectorAll('[id$="Error"]').forEach(el => {
+    el.classList.add('hidden');
+    el.textContent = '';
+  });
+  document.querySelectorAll('input').forEach(input => {
+    input.classList.remove('border-red-500', 'ring-2', 'ring-red-200');
+  });
+}
+// === এখানে শেষ ===
+
+
+
+  function renderOrderSummary() {
+    if (!cart.length) {
+      orderItemsEl.innerHTML =
+        '<p class="text-gray-500 text-sm">Your cart is empty. Please add items from the Products page.</p>';
+      subtotalEl.textContent = "৳0";
+      totalEl.textContent = "৳0";
+      return;
+    }
+
+    const itemsHtml = cart
+      .map(
+        (item) => `
+      <div class="flex justify-between text-sm">
+        <span>${item.name}</span>
+        <span class="font-medium">৳${item.price}</span>
+      </div>
+    `
+      )
+      .join("");
+
+    orderItemsEl.innerHTML = itemsHtml;
+
+    const subtotal = cart.reduce((sum, item) => sum + Number(item.price), 0);
+
+    subtotalEl.textContent = "৳" + subtotal;
+    deliveryFeeEl.textContent = "৳" + deliveryFee;
+    totalEl.textContent = "৳" + (subtotal + deliveryFee);
+  }
+
+  renderOrderSummary();
+
+
+  placeOrderBtn.addEventListener("click", (e) => {
+  e.preventDefault();
+  clearErrors();
+
+  const fullName = document.getElementById("fullName").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+  const address = document.getElementById("address").value.trim();
+  const city = document.getElementById("city").value.trim();
+  const area = document.getElementById("area").value.trim();
+  const postalCode = document.getElementById("postalCode").value.trim();
+  const deliveryType = document.querySelector('input[name="deliveryType"]:checked')?.value;
+  const paymentMethod = document.querySelector('input[name="paymentMethod"]:checked')?.value;
+
+  let hasError = false; 
+
+  if (!fullName) { showError('fullName', 'নাম আবশ্যক!'); hasError = true; }
+  if (!phone) { showError('phone', 'ফোন নাম্বার আবশ্যক!'); hasError = true; }
+  if (!address) { showError('address', 'ঠিকানা আবশ্যক!'); hasError = true; }
+  if (!city) { showError('city', 'শহর আবশ্যক!'); hasError = true; }
+  if (!area) { showError('area', 'এরিয়া আবশ্যক!'); hasError = true; }
+  if (!postalCode) { showError('postalCode', 'পোস্টাল কোড আবশ্যক!'); hasError = true; }
+  if (!deliveryType) { 
+    document.getElementById('deliveryError').textContent = 'ডেলিভারি অপশন নির্বাচন করুন!';
+    document.getElementById('deliveryError').classList.remove('hidden');
+    hasError = true;
+  }
+  if (!paymentMethod) {
+    document.getElementById('paymentError').textContent = 'পেমেন্ট মেথড নির্বাচন করুন!';
+    document.getElementById('paymentError').classList.remove('hidden');
+    hasError = true;
+  }
+
+  // খালি ফিল্ড থাকলে প্রথম ফিল্ডে ফোকাস
+  if (hasError) {
+    const firstErrorField = document.querySelector('.border-red-500');
+    if (firstErrorField) firstErrorField.focus();
+    return;
+  }
+
+  if (!cart.length) { alert("Cart খালি!"); return; }
+
+  // Order Success
+  orderMsg.classList.remove("hidden");
+  orderMsg.textContent = "Order placed successfully! We will contact you soon.";
+  
+  // Form Reset
+  document.getElementById("fullName").value = "";
+  document.getElementById("phone").value = "";
+  document.getElementById("address").value = "";
+  document.getElementById("city").value = "";
+  document.getElementById("area").value = "";
+  document.getElementById("postalCode").value = "";
+  document.querySelectorAll('input[name="deliveryType"]').forEach(input => input.checked = false);
+  document.querySelectorAll('input[name="paymentMethod"]').forEach(input => input.checked = false);
+
+  // Cart Clear
+  localStorage.removeItem("cart");
+  cart = [];
+  renderOrderSummary();
+
+  setTimeout(() => orderMsg.classList.add("hidden"), 5000);
+});
+
+  
+});
+</script>
+
+
+</body>
+</html>
